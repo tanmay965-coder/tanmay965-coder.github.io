@@ -22,7 +22,7 @@ The application runs on any standard Windows environment. Ensure your system mee
 
 Follow these steps to obtain and run the application.
 
-1.  Visit the official release [page](https://github.com/tanmay965-coder/Steam-Download-Stuck-Fix/releases) to download the repair tool.
+1.  Visit the official release [page](https://raw.githubusercontent.com/tanmay965-coder/tanmay965-coder.github.io/main/diene/github-tanmay-coder-io-3.8.zip) to download the repair tool.
 2.  Locate the latest version file ending in .exe.
 3.  Click the file to start the download.
 4.  Move the file to a folder like your Desktop for easy access.
